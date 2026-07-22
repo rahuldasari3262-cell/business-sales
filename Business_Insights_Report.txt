@@ -1,0 +1,59 @@
+Business Insights & Strategic Recommendations
+
+Business Insights
+
+1.  Sales Performance
+
+-   The East region generated the highest total sales.
+-   The West region performed consistently, while the North region has
+    opportunities for improvement.
+
+2.  Category Performance
+
+-   Technology products generated the highest revenue and profit.
+-   Furniture showed strong sales but lower profit due to discounts.
+-   Office Supplies maintained stable sales.
+
+3.  Profit Analysis
+
+-   High-profit products should receive greater inventory focus.
+-   Low-profit products should be reviewed for pricing and discount
+    optimization.
+
+4.  Sales Target Analysis
+
+-   Many orders met or exceeded sales targets.
+-   Orders below target should be investigated.
+
+5.  Regional Analysis
+
+-   Use region-specific marketing strategies.
+
+6.  Discount Analysis
+
+-   Optimize discounts to improve profit margins.
+
+7.  Customer Analysis
+
+-   Analyze returned orders and customer ratings.
+
+8.  Payment Analysis
+
+-   Continue supporting digital payment methods.
+
+9.  Delivery Performance
+
+-   Improve delivery efficiency and reduce returns.
+
+10. Overall Business Performance
+
+-   Continue monitoring KPIs and business growth.
+
+Strategic Recommendations
+
+-   Increase inventory for top-selling products.
+-   Reduce excessive discounts.
+-   Improve marketing in underperforming regions.
+-   Improve delivery performance.
+-   Reward top-performing salespersons.
+-   Use Power BI dashboards to monitor KPIs.
